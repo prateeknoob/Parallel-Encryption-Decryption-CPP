@@ -1,0 +1,6 @@
+make clean
+make
+python3 makeDir.py
+./encrypt_decrypt
+test
+encrypt/decrypt
